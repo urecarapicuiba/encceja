@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Certificação do Encceja</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{--green:#0c4a37;--mid:#0f7a55;--pale:#e6f0eb;--sun:#ffd25c;--ink:#16302a;--line:#c9d8d1}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--pale);color:var(--ink);color-scheme:light;font:17px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0}
+h2{font-size:24px}p{margin:0}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:8px 18px;border:0;border-radius:12px;background:var(--sun);color:#0b3528;font:700 17px/1.2 Figtree,sans-serif;text-decoration:none;cursor:pointer;touch-action:manipulation}
+.btn:hover{background:#ffdd83}.btn:active{transform:scale(.985)}.ghost{background:none;box-shadow:inset 0 0 0 1.5px var(--green);color:var(--green)}.ghost:hover{background:var(--pale)}
+:focus-visible{outline:3px solid var(--mid);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Celular */
+header{background:var(--green);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px}
+header small{display:block;color:var(--sun);font-size:15px;font-weight:600}
+h1{font-size:27px;margin:3px 0 4px;text-wrap:balance}header p{color:#dcebe4;font-size:16px}header svg{width:62px;flex:none}
+.emit{background:#fff;padding:0 20px}
+.opt{padding:20px 0;display:grid;grid-template-columns:28px minmax(0,1fr);row-gap:8px}.opt>*{grid-column:2}
+.opt+.opt{border-top:1px solid var(--line)}
+.n{grid-column:1!important;font:700 24px/1.1 "Bricolage Grotesque",sans-serif;color:var(--mid)}
+.opt .btn{justify-content:space-between;margin-top:4px}
+.site{font-size:14px;color:#46615a}
+.join{padding:22px 20px 32px}.join h2{display:flex}.join h2 .n{width:28px;flex:none}
+.join ol{margin:14px 0 18px;padding:0;list-style:none;counter-reset:p;display:grid;gap:10px}
+.join li.s{counter-increment:p;display:flex;gap:10px;font-size:16px}
+.s::before{content:counter(p);flex:none;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;font-size:15px;display:grid;place-items:center}
+.lead{margin-top:8px}
+.find{background:#fff;border-radius:16px;padding:18px;display:grid;gap:18px}
+label{display:block;font-weight:700;margin-bottom:6px}.box{position:relative}
+input,select{width:100%;height:54px;padding:0 14px;border:2px solid var(--green);border-radius:12px;background:#fff;color:var(--ink);font:500 17px Figtree,sans-serif}
+input::placeholder{color:#5b736b}
+#lista{position:absolute;z-index:5;inset:calc(100% + 6px) 0 auto;margin:0;padding:6px;list-style:none;background:#fff;border-radius:12px;box-shadow:0 0 0 1px var(--line),0 14px 34px #0c4a3733;max-height:270px;overflow:auto;overscroll-behavior:contain}
+#lista li{padding:11px 12px;border-radius:8px;cursor:pointer}#lista li[aria-selected=true],#lista li:hover{background:var(--pale)}#lista .none{cursor:default;background:none}
+#which{margin-top:14px}#which p{font-size:16px;margin-bottom:10px}#which a{display:inline-block;padding:11px 0;color:var(--mid);font-weight:700}
+#out h3{font-size:22px;margin:0 0 8px}
+.mail{display:block;font-weight:700;font-size:18px;color:var(--green);overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.acts{display:grid;gap:10px;margin-top:12px}.note{font-size:16px;color:#46615a}
+#say{font-size:15px;color:var(--mid);font-weight:600;margin-top:8px}#say:empty{display:none}
+/* espaço para a lista aparecer acima do teclado */
+@media(max-width:899px){.join:has(#cidade:focus){padding-bottom:65vh}}
+@media(max-width:350px){header svg{display:none}}
+/* Tablet em pé */
+@media(min-width:620px) and (max-width:899px){.emit{display:grid;grid-template-columns:1fr 1fr;gap:28px}.opt{align-content:start}.opt+.opt{border:0}}
+/* Computador: tudo em uma tela */
+@media(min-width:900px){
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+header{padding:clamp(12px,2.6vh,30px) max(32px,4vw)}h1{font-size:clamp(28px,5vh,44px)}header svg{width:clamp(62px,12vh,112px)}
+main{flex:1;display:grid;grid-template-columns:minmax(0,37fr) minmax(0,63fr)}
+.emit{padding:0 32px 0 max(32px,4vw);display:grid;grid-template-rows:1fr 1fr}
+.opt{align-content:center;padding:14px 0}h2{font-size:clamp(23px,3.6vh,30px)}
+.join{padding:18px max(32px,4vw) 18px 36px;display:flex;flex-direction:column;justify-content:center}
+.join ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:clamp(12px,2.4vh,26px) 0}
+.find{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:clamp(18px,3vh,30px);min-height:250px}
+}
+@media(min-width:900px) and (max-height:760px){
+body{font-size:16px;line-height:1.38}header{padding-block:8px}header p{display:none}header small{font-size:14px}h1{font-size:28px;margin:0}header svg{width:46px}
+.opt{padding:8px 0;row-gap:5px}.btn{min-height:44px;font-size:16px;padding:6px 14px}
+.join{padding-block:10px}.lead{margin-top:4px}.join ol{margin:10px 0;gap:14px}.join li.s{font-size:15px;line-height:1.35}.s::before{width:24px;height:24px}
+.find{padding:14px 18px;gap:22px;min-height:236px}label{margin-bottom:4px}input,select{height:46px}
+#which{margin-top:8px}#which p{font-size:15px;margin-bottom:6px}#which a{padding:6px 0}#out h3{font-size:19px;margin-bottom:4px}.mail{font-size:16px}.acts{gap:8px;margin-top:8px}#say{margin-top:6px}
+}
+</style></head><body>
+<header><div><small>Guia do participante / Encceja</small><h1>Certificação e junção de notas</h1><p>Escolha a opção do seu caso.</p></div>
+<svg viewBox="0 0 180 210" aria-hidden="true"><rect x="22" y="8" width="140" height="190" rx="10" fill="#0f7a55" transform="rotate(7 92 103)"/><g transform="rotate(-4 90 105)"><rect x="16" y="10" width="144" height="188" rx="10" fill="#fff"/><g stroke="#c5d9cf" stroke-width="7" stroke-linecap="round"><path d="M38 40h72" stroke="#0c4a37" stroke-width="11"/><path d="M38 66h100M38 85h100M38 104h62M38 176h46"/></g><path d="M108 140v54l17-11 17 11v-54z" fill="#e2a91f"/><circle cx="125" cy="128" r="28" fill="#ffd25c"/><path d="m113 128 9 9 16-18" fill="none" stroke="#0c4a37" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg></header>
+<main>
+<div class="emit">
+<section class="opt"><span class="n">1</span><h2>Secretaria da Educação</h2><p>Para quem escolheu a <b>Secretaria da Educação de SP</b> como certificadora na inscrição.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://sed.educacao.sp.gov.br/SedDiplomas/ValidarDocDiploma/ConsultaDocumento">Emitir pela Secretaria <span aria-hidden="true">↗</span></a><span class="site">sed.educacao.sp.gov.br</span></section>
+<section class="opt"><span class="n">2</span><h2>Instituto Federal (IFSP)</h2><p>Para quem escolheu o <b>IFSP</b> como certificadora na inscrição.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://suap.ifsp.edu.br/encceja_ifsp/solicitar_certificado_inep/">Emitir pelo Instituto <span aria-hidden="true">↗</span></a><span class="site">suap.ifsp.edu.br</span></section>
+</div>
+<section class="join" id="juntar-notas"><h2><span class="n">3</span>Junção de notas</h2>
+<p class="lead">Para quem foi aprovado em matérias diferentes, em <b>anos diferentes</b>, e quer reunir tudo em um certificado. A junção é feita pela <b>Unidade Regional de Ensino (URE) do seu município</b>.</p>
+<ol><li class="s">Reúna os comprovantes das matérias aprovadas em cada ano.</li><li class="s">Escolha seu município para ver qual é a sua URE.</li><li class="s">Solicite a junção pelo e-mail da URE.</li></ol>
+<div class="find"><div><label for="cidade">Em qual município você mora?</label>
+<div class="box"><input id="cidade" type="text" role="combobox" aria-expanded="false" aria-controls="lista" aria-autocomplete="list" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="Digite o nome da cidade"><ul id="lista" role="listbox" aria-label="Municípios" hidden></ul></div>
+<div id="which"></div></div>
+<div><div id="out" aria-live="polite"><p class="note">O e-mail da URE do seu município aparece aqui.</p></div><p id="say" role="status"></p></div></div>
+</section>
+</main>
+<script>
+{
+// Para atualizar um contato, edite a linha: [Unidade Regional, e-mail, municípios]
+const URES=[
+["Adamantina", "ada.sevesc@educacao.sp.gov.br", ["Adamantina", "Dracena", "Flora Rica", "Flórida Paulista", "Inúbia Paulista", "Irapuru", "Junqueirópolis", "Lucélia", "Mariápolis", "Monte Castelo", "Nova Guataporanga", "Osvaldo Cruz", "Ouro Verde", "Pacaembu", "Panorama", "Paulicéia", "Pracinha", "Sagres", "Salmourão", "Santa Mercedes", "São João do Pau d'Alho", "Tupi Paulista"]],
+["Americana", "ame.sevesc@educacao.sp.gov.br", ["Americana", "Nova Odessa", "Santa Bárbara d'Oeste"]],
+["Andradina", "and.sevesc@educacao.sp.gov.br", ["Andradina", "Castilho", "Guaraçaí", "Ilha Solteira", "Itapura", "Lavínia", "Mirandópolis", "Murutinga do Sul", "Nova Independência", "Pereira Barreto", "Sud Mennucci"]],
+["Apiaí", "api.sevesc@educacao.sp.gov.br", ["Apiaí", "Barra do Chapéu", "Guapiara", "Iporanga", "Itaóca", "Itapirapuã Paulista", "Ribeira", "Ribeirão Branco"]],
+["Araçatuba", "arc.sevesc@educacao.sp.gov.br", ["Araçatuba", "Bento de Abreu", "Guararapes", "Rubiácea", "Santo Antônio do Aracanguá", "Valparaíso"]],
+["Araraquara", "ara.sevesc@educacao.sp.gov.br", ["Américo Brasiliense", "Araraquara", "Boa Esperança do Sul", "Gavião Peixoto", "Matão", "Motuca", "Nova Europa", "Rincão", "Santa Lúcia", "Trabiju"]],
+["Assis", "ass.sevesc@educacao.sp.gov.br", ["Assis", "Borá", "Cândido Mota", "Cruzália", "Florínea", "Iepê", "Lutécia", "Maracaí", "Nantes", "Palmital", "Paraguaçu Paulista", "Pedrinhas Paulista", "Platina", "Tarumã"]],
+["Avaré", "ava.sevesc@educacao.sp.gov.br", ["Águas de Santa Bárbara", "Arandu", "Avaré", "Cerqueira César", "Iaras", "Itaí", "Taquarituba"]],
+["Barretos", "bat.sevesc@educacao.sp.gov.br", ["Altair", "Barretos", "Colina", "Colômbia", "Guaíra", "Guaraci", "Jaborandi", "Olímpia", "Severínia"]],
+["Bauru", "bau.sevesc@educacao.sp.gov.br", ["Agudos", "Arealva", "Avaí", "Balbinos", "Bauru", "Cabrália Paulista", "Duartina", "Iacanga", "Lençóis Paulista", "Lucianópolis", "Paulistânia", "Pirajuí", "Piratininga", "Presidente Alves", "Reginópolis", "Ubirajara"]],
+["Birigui", "bir.sevesc@educacao.sp.gov.br", ["Bilac", "Birigui", "Brejo Alegre", "Buritama", "Coroados", "Gabriel Monteiro", "Glicério", "Lourdes", "Piacatu", "Turiúba"]],
+["Botucatu", "bot.sevesc@educacao.sp.gov.br", ["Anhembi", "Areiópolis", "Bofete", "Botucatu", "Cesário Lange", "Conchas", "Itatinga", "Laranjal Paulista", "Pardinho", "Pereiras", "Porangaba", "Pratânia", "Quadra", "São Manuel", "Torre de Pedra"]],
+["Bragança Paulista", "bpt.sevesc@educacao.sp.gov.br", ["Atibaia", "Bom Jesus dos Perdões", "Bragança Paulista", "Joanópolis", "Morungaba", "Nazaré Paulista", "Pedra Bela", "Pinhalzinho", "Piracaia", "Socorro", "Tuiuti", "Vargem"]],
+["Caieiras", "cai.sevesc@educacao.sp.gov.br", ["Caieiras", "Cajamar", "Francisco Morato", "Franco da Rocha", "Mairiporã"]],
+["Campinas Leste", "clt.sevesc@educacao.sp.gov.br", ["Campinas", "Jaguariúna"]],
+["Campinas Oeste", "coe.sevesc@educacao.sp.gov.br", ["Campinas", "Valinhos", "Vinhedo"]],
+["Capivari", "cap.sevesc@educacao.sp.gov.br", ["Capivari", "Elias Fausto", "Indaiatuba", "Mombuca", "Monte Mor", "Rafard", "Rio das Pedras"]],
+["Caraguatatuba", "cgt.sevesc@educacao.sp.gov.br", ["Caraguatatuba", "Ilhabela", "São Sebastião", "Ubatuba"]],
+["Carapicuíba", "car.sevesc@educacao.sp.gov.br", ["Carapicuíba", "Cotia"]],
+["Catanduva", "cat.sevesc@educacao.sp.gov.br", ["Ariranha", "Cajobi", "Catanduva", "Catiguá", "Elisiário", "Embaúba", "Itajobi", "Marapoama", "Novais", "Novo Horizonte", "Palmares Paulista", "Paraíso", "Pindorama", "Santa Adélia", "Tabapuã"]],
+["Centro", "ctr.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Centro Oeste", "cto.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Centro Sul", "cts.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Diadema", "dia.sevesc@educacao.sp.gov.br", ["Diadema"]],
+["Fernandópolis", "fer.sevesc@educacao.sp.gov.br", ["Estrela d'Oeste", "Fernandópolis", "General Salgado", "Guarani d'Oeste", "Indiaporã", "Macedônia", "Magda", "Meridiano", "Mira Estrela", "Ouroeste", "Pedranópolis", "Populina", "São João das Duas Pontes", "São João de Iracema", "Turmalina"]],
+["Franca", "fra.sevesc@educacao.sp.gov.br", ["Cristais Paulista", "Franca", "Itirapuã", "Jeriquara", "Patrocínio Paulista", "Pedregulho", "Restinga", "Ribeirão Corrente", "Rifaina", "São José da Bela Vista"]],
+["Guaratinguetá", "gtg.sevesc@educacao.sp.gov.br", ["Aparecida", "Arapeí", "Areias", "Bananal", "Cachoeira Paulista", "Canas", "Cruzeiro", "Cunha", "Guaratinguetá", "Lavrinhas", "Lorena", "Piquete", "Potim", "Queluz", "Roseira", "São José do Barreiro", "Silveiras"]],
+["Guarulhos Norte", "gno.sevesc@educacao.sp.gov.br", ["Guarulhos"]],
+["Guarulhos Sul", "gsu.sevesc@educacao.sp.gov.br", ["Guarulhos"]],
+["Itapecerica da Serra", "its.sevesc@educacao.sp.gov.br", ["Embu-Guaçu", "Itapecerica da Serra", "Juquitiba", "São Lourenço da Serra"]],
+["Itapetininga", "itn.sevesc@educacao.sp.gov.br", ["Alambari", "Angatuba", "Campina do Monte Alegre", "Guareí", "Itapetininga", "Paranapanema", "São Miguel Arcanjo", "Sarapuí", "Tatuí"]],
+["Itapeva", "itv.sevesc@educacao.sp.gov.br", ["Buri", "Capão Bonito", "Itapeva", "Nova Campina", "Ribeirão Grande", "Taquarivaí"]],
+["Itapevi", "itp.sevesc@educacao.sp.gov.br", ["Barueri", "Itapevi", "Jandira", "Pirapora do Bom Jesus", "Santana de Parnaíba"]],
+["Itaquaquecetuba", "itq.sevesc@educacao.sp.gov.br", ["Itaquaquecetuba", "Poá"]],
+["Itararé", "itr.sevesc@educacao.sp.gov.br", ["Barão de Antonina", "Bom Sucesso de Itararé", "Coronel Macedo", "Itaberá", "Itaporanga", "Itararé", "Riversul"]],
+["Itu", "itu.sevesc@educacao.sp.gov.br", ["Boituva", "Cabreúva", "Cerquilho", "Iperó", "Itu", "Jumirim", "Porto Feliz", "Salto", "Tietê"]],
+["Jaboticabal", "jab.sevesc@educacao.sp.gov.br", ["Bebedouro", "Guariba", "Guatapará", "Jaboticabal", "Monte Alto", "Monte Azul Paulista", "Pradópolis", "Taiaçu", "Taiúva", "Taquaral"]],
+["Jacareí", "jac.sevesc@educacao.sp.gov.br", ["Arujá", "Guararema", "Igaratá", "Jacareí", "Santa Branca", "Santa Isabel"]],
+["Jales", "jal.sevesc@educacao.sp.gov.br", ["Aparecida d'Oeste", "Aspásia", "Auriflama", "Dirce Reis", "Dolcinópolis", "Guzolândia", "Jales", "Marinópolis", "Mesópolis", "Nova Canaã Paulista", "Palmeira d'Oeste", "Paranapuã", "Pontalinda", "Rubinéia", "Santa Albertina", "Santa Clara d'Oeste", "Santa Fé do Sul", "Santa Rita d'Oeste", "Santa Salete", "Santana da Ponte Pensa", "São Francisco", "Suzanápolis", "Três Fronteiras", "Urânia", "Vitória Brasil"]],
+["Jaú", "jau.sevesc@educacao.sp.gov.br", ["Bariri", "Barra Bonita", "Bocaina", "Boracéia", "Borebi", "Brotas", "Dois Córregos", "Igaraçu do Tietê", "Itaju", "Itapuí", "Jaú", "Macatuba", "Mineiros do Tietê", "Pederneiras", "Torrinha"]],
+["José Bonifácio", "jbo.sevesc@educacao.sp.gov.br", ["Adolfo", "Bálsamo", "Irapuã", "Jaci", "José Bonifácio", "Mendonça", "Mirassol", "Monte Aprazível", "Neves Paulista", "Nipoã", "Nova Aliança", "Planalto", "Poloni", "Sales", "Tanabi", "Ubarana", "União Paulista", "Urupês", "Zacarias"]],
+["Jundiaí", "jnd.sevesc@educacao.sp.gov.br", ["Campo Limpo Paulista", "Itatiba", "Itupeva", "Jarinu", "Jundiaí", "Louveira", "Várzea Paulista"]],
+["Leste 1", "lt1.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Leste 2", "lt2.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Leste 3", "lt3.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Leste 4", "lt4.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Leste 5", "lt5.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Limeira", "lim.sevesc@educacao.sp.gov.br", ["Artur Nogueira", "Cordeirópolis", "Cosmópolis", "Engenheiro Coelho", "Ipeúna", "Iracemápolis", "Limeira", "Rio Claro", "Santa Gertrudes"]],
+["Lins", "lin.sevesc@educacao.sp.gov.br", ["Cafelândia", "Getulina", "Guaiçara", "Guaimbê", "Guarantã", "Lins", "Pongaí", "Promissão", "Sabino", "Uru"]],
+["Marília", "mar.sevesc@educacao.sp.gov.br", ["Álvaro de Carvalho", "Alvinlândia", "Echaporã", "Fernão", "Gália", "Garça", "Júlio Mesquita", "Lupércio", "Marília", "Ocauçu", "Oriente", "Oscar Bressane", "Pompéia", "Vera Cruz"]],
+["Mauá", "mau.sevesc@educacao.sp.gov.br", ["Mauá", "Ribeirão Pires", "Rio Grande da Serra"]],
+["Miracatu", "mir.sevesc@educacao.sp.gov.br", ["Iguape", "Ilha Comprida", "Itariri", "Juquiá", "Miracatu", "Pedro de Toledo"]],
+["Mirante do Paranapanema", "mpa.sevesc@educacao.sp.gov.br", ["Estrela do Norte", "Euclides da Cunha Paulista", "Mirante do Paranapanema", "Narandiba", "Rosana", "Sandovalina", "Tarabai", "Teodoro Sampaio"]],
+["Mogi das Cruzes", "mgc.sevesc@educacao.sp.gov.br", ["Biritiba Mirim", "Mogi das Cruzes", "Salesópolis"]],
+["Mogi Mirim", "mgm.sevesc@educacao.sp.gov.br", ["Águas de Lindóia", "Amparo", "Conchal", "Estiva Gerbi", "Holambra", "Itapira", "Lindóia", "Mogi Guaçu", "Mogi Mirim", "Monte Alegre do Sul", "Pedreira", "Santo Antônio de Posse", "Serra Negra"]],
+["Norte 1", "nt1.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Norte 2", "nt2.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Osasco", "osc.sevesc@educacao.sp.gov.br", ["Osasco"]],
+["Ourinhos", "our.sevesc@educacao.sp.gov.br", ["Bernardino de Campos", "Campos Novos Paulista", "Canitar", "Chavantes", "Espírito Santo do Turvo", "Ibirarema", "Ipaussu", "Ourinhos", "Ribeirão do Sul", "Salto Grande", "Santa Cruz do Rio Pardo", "São Pedro do Turvo"]],
+["Penápolis", "pen.sevesc@educacao.sp.gov.br", ["Alto Alegre", "Avanhandava", "Barbosa", "Braúna", "Clementina", "Luiziânia", "Penápolis", "Santópolis do Aguapeí"]],
+["Pindamonhangaba", "pdm.sevesc@educacao.sp.gov.br", ["Campos do Jordão", "Pindamonhangaba", "Santo Antônio do Pinhal", "São Bento do Sapucaí", "Tremembé"]],
+["Piracicaba", "pir.sevesc@educacao.sp.gov.br", ["Águas de São Pedro", "Charqueada", "Piracicaba", "Saltinho", "Santa Maria da Serra", "São Pedro"]],
+["Piraju", "pju.sevesc@educacao.sp.gov.br", ["Fartura", "Manduri", "Óleo", "Piraju", "Sarutaiá", "Taguaí", "Tejupá", "Timburi"]],
+["Pirassununga", "prs.sevesc@educacao.sp.gov.br", ["Analândia", "Araras", "Leme", "Pirassununga", "Porto Ferreira", "Santa Cruz da Conceição", "Santa Cruz das Palmeiras", "Santa Rita do Passa Quatro"]],
+["Presidente Prudente", "ppr.sevesc@educacao.sp.gov.br", ["Alfredo Marcondes", "Álvares Machado", "Anhumas", "Caiabu", "Indiana", "Martinópolis", "Pirapozinho", "Presidente Prudente", "Regente Feijó", "Santo Expedito", "Taciba"]],
+["Registro", "reg.sevesc@educacao.sp.gov.br", ["Barra do Turvo", "Cajati", "Cananéia", "Eldorado", "Jacupiranga", "Pariquera-Açu", "Registro", "Sete Barras"]],
+["Ribeirão Preto", "rpt.sevesc@educacao.sp.gov.br", ["Altinópolis", "Batatais", "Brodowski", "Cajuru", "Cássia dos Coqueiros", "Cravinhos", "Luís Antônio", "Ribeirão Preto", "Santa Cruz da Esperança", "Santa Rosa de Viterbo", "Santo Antônio da Alegria", "São Simão", "Serra Azul", "Serrana"]],
+["Santo Anastácio", "sat.sevesc@educacao.sp.gov.br", ["Caiuá", "Emilianópolis", "Marabá Paulista", "Piquerobi", "Presidente Bernardes", "Presidente Epitácio", "Presidente Venceslau", "Ribeirão dos Índios", "Santo Anastácio"]],
+["Santo André", "sta.sevesc@educacao.sp.gov.br", ["Santo André"]],
+["Santos", "san.sevesc@educacao.sp.gov.br", ["Bertioga", "Cubatão", "Guarujá", "Santos"]],
+["São Bernardo do Campo", "sbc.sevesc@educacao.sp.gov.br", ["São Bernardo do Campo", "São Caetano do Sul"]],
+["São Carlos", "scl.sevesc@educacao.sp.gov.br", ["Corumbataí", "Descalvado", "Dourado", "Ibaté", "Itirapina", "Ribeirão Bonito", "São Carlos"]],
+["São João da Boa Vista", "sjv.sevesc@educacao.sp.gov.br", ["Aguaí", "Águas da Prata", "Caconde", "Casa Branca", "Divinolândia", "Espírito Santo do Pinhal", "Itobi", "Mococa", "Santo Antônio do Jardim", "São João da Boa Vista", "São José do Rio Pardo", "São Sebastião da Grama", "Tambaú", "Tapiratiba", "Vargem Grande do Sul"]],
+["São Joaquim da Barra", "sjb.sevesc@educacao.sp.gov.br", ["Aramina", "Buritizal", "Guará", "Igarapava", "Ipuã", "Ituverava", "Miguelópolis", "Morro Agudo", "Nuporanga", "Orlândia", "Sales Oliveira", "São Joaquim da Barra"]],
+["São José do Rio Preto", "sjr.sevesc@educacao.sp.gov.br", ["Bady Bassitt", "Cedral", "Guapiaçu", "Ibirá", "Icém", "Ipiguá", "Mirassolândia", "Nova Granada", "Onda Verde", "Orindiúva", "Palestina", "Potirendaba", "São José do Rio Preto", "Uchoa"]],
+["São José dos Campos", "sjc.sevesc@educacao.sp.gov.br", ["Monteiro Lobato", "São José dos Campos"]],
+["São Roque", "srq.sevesc@educacao.sp.gov.br", ["Alumínio", "Araçariguama", "Ibiúna", "Mairinque", "São Roque", "Vargem Grande Paulista"]],
+["São Vicente", "svi.sevesc@educacao.sp.gov.br", ["Itanhaém", "Mongaguá", "Peruíbe", "Praia Grande", "São Vicente"]],
+["Sertãozinho", "ser.sevesc@educacao.sp.gov.br", ["Barrinha", "Dumont", "Jardinópolis", "Pitangueiras", "Pontal", "Sertãozinho", "Terra Roxa", "Viradouro"]],
+["Sorocaba", "sor.sevesc@educacao.sp.gov.br", ["Sorocaba"]],
+["Sul 1", "su1.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Sul 2", "su2.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Sul 3", "su3.sevesc@educacao.sp.gov.br", ["São Paulo"]],
+["Sumaré", "sum.sevesc@educacao.sp.gov.br", ["Hortolândia", "Paulínia", "Sumaré"]],
+["Suzano", "suz.sevesc@educacao.sp.gov.br", ["Ferraz de Vasconcelos", "Suzano"]],
+["Taboão da Serra", "tab.sevesc@educacao.sp.gov.br", ["Embu das Artes", "Taboão da Serra"]],
+["Taquaritinga", "taq.sevesc@educacao.sp.gov.br", ["Borborema", "Cândido Rodrigues", "Dobrada", "Fernando Prestes", "Ibitinga", "Itápolis", "Pirangi", "Santa Ernestina", "Tabatinga", "Taquaritinga", "Vista Alegre do Alto"]],
+["Taubaté", "tau.sevesc@educacao.sp.gov.br", ["Caçapava", "Jambeiro", "Lagoinha", "Natividade da Serra", "Paraibuna", "Redenção da Serra", "São Luiz do Paraitinga", "Taubaté"]],
+["Tupã", "tup.sevesc@educacao.sp.gov.br", ["Arco-Íris", "Bastos", "Herculândia", "Iacri", "João Ramalho", "Parapuã", "Quatá", "Queiroz", "Quintana", "Rancharia", "Rinópolis", "Tupã"]],
+["Votorantim", "vot.sevesc@educacao.sp.gov.br", ["Araçoiaba da Serra", "Capela do Alto", "Piedade", "Pilar do Sul", "Salto de Pirapora", "Tapiraí", "Votorantim"]],
+["Votuporanga", "vtp.sevesc@educacao.sp.gov.br", ["Álvares Florence", "Américo de Campos", "Cardoso", "Cosmorama", "Floreal", "Gastão Vidigal", "Macaubal", "Monções", "Nhandeara", "Nova Castilho", "Nova Luzitânia", "Parisi", "Paulo de Faria", "Pontes Gestal", "Riolândia", "Sebastianópolis do Sul", "Valentim Gentil", "Votuporanga"]]
+];
+const MAPA='https://transparencia.educacao.sp.gov.br/Home/MapaDeEscolasPorDiretoria';
+const $=i=>document.getElementById(i),inp=$('cidade'),list=$('lista'),out=$('out'),say=$('say'),which=$('which');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const by={};for(const u of URES)for(const c of u[2])(by[c]??=[]).push(u);
+const cities=Object.keys(by).sort((a,b)=>a.localeCompare(b,'pt-BR')).map(c=>[c,norm(c)]);
+let hits=[],at=-1,city='',ure='';
+const el=(t,p={},...k)=>{const e=document.createElement(t);Object.assign(e,p);e.append(...k);return e};
+const close=()=>{list.hidden=true;inp.setAttribute('aria-expanded','false');inp.removeAttribute('aria-activedescendant')};
+const mark=()=>{[...list.children].forEach((l,i)=>l.setAttribute('aria-selected',i===at));const l=list.children[at];if(l&&hits.length){inp.setAttribute('aria-activedescendant',l.id);l.scrollIntoView({block:'nearest'})}};
+function search(){
+  const q=norm(inp.value);if(!q){hits=[];return close()}
+  hits=[...cities.filter(c=>c[1].startsWith(q)),...cities.filter(c=>!c[1].startsWith(q)&&c[1].includes(q))].slice(0,30).map(c=>c[0]);
+  at=hits.length?0:-1;
+  list.replaceChildren(...(hits.length?hits.map((c,i)=>{const l=el('li',{id:'op'+i,textContent:c});l.setAttribute('role','option');l.onmousedown=e=>e.preventDefault();l.onclick=()=>{pick(c);if(innerWidth<900)inp.blur()};return l}):[el('li',{className:'none',textContent:'Nenhum município de SP com esse nome.'})]));
+  list.hidden=false;inp.setAttribute('aria-expanded','true');
+  if(innerWidth>=900)list.style.maxHeight=Math.max(150,innerHeight-inp.getBoundingClientRect().bottom-18)+'px';else list.style.maxHeight='';
+  mark();
+}
+async function copy(text,ok){let done=false;
+  try{await navigator.clipboard.writeText(text);done=true}catch{
+    const t=el('textarea',{value:text,readOnly:true});t.style.cssText='position:fixed;top:0;opacity:0;font-size:16px';document.body.append(t);t.select();
+    try{done=document.execCommand('copy')}catch{}
+    t.remove();
+  }
+  say.textContent=done?ok:'Não foi possível copiar. Selecione o e-mail e copie manualmente.'}
+const subject='Encceja: solicitação de junção de notas';
+const body=()=>`Olá,\n\nFui aprovado(a) em matérias do Encceja em anos diferentes e solicito a junção das notas para emissão do certificado.\n\nNome completo: \nCPF: \nRG (com dígito e UF): \nMunicípio onde moro: ${city}\nNível (fundamental ou médio): \nMatérias aprovadas e ano de cada uma: \n\nSeguem em anexo os comprovantes.\n\nObrigado(a).`;
+const btn=(t,f,c='btn')=>el('button',{type:'button',className:c,textContent:t,onclick:f});
+const mailto=m=>`mailto:${m}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body())}`;
+const hint=t=>out.replaceChildren(el('p',{className:'note',textContent:t}));
+function show([u,m]){
+  ure=u;say.textContent='';
+  out.replaceChildren(el('h3',{textContent:'Unidade Regional de Ensino '+u}),el('span',{textContent:'E-mail da URE'}),el('span',{className:'mail',textContent:m}),
+    el('div',{className:'acts'},btn('Copiar e-mail',()=>copy(m,'E-mail copiado.')),el('a',{className:'btn ghost',href:mailto(m),textContent:'Escrever e-mail'})));
+}
+function pick(c){
+  city=c;ure='';inp.value=c;close();say.textContent='';which.replaceChildren();const us=by[c];
+  if(us.length===1)return show(us[0]);
+  const sel=el('select',{id:'ure',onchange:()=>show(us[sel.value])},el('option',{value:'',textContent:'Selecione a unidade',disabled:true,selected:true}),...us.map(([u],i)=>el('option',{value:i,textContent:u})));
+  which.append(el('p',{textContent:`${c} tem ${us.length} Unidades Regionais. A sua depende do endereço.`}),el('label',{htmlFor:'ure',textContent:'Qual é a sua unidade?'}),sel,el('a',{href:MAPA,target:'_blank',rel:'noopener',textContent:'Não sei, ver no mapa ↗'}));
+  hint('Selecione a unidade para ver o e-mail.');
+}
+inp.addEventListener('input',()=>{if(city){city=ure='';say.textContent='';which.replaceChildren();hint('Escolha o município na lista.')}search()});
+inp.addEventListener('focus',()=>{if(innerWidth<900)setTimeout(()=>inp.labels[0].scrollIntoView({block:'start'}),250);if(city)inp.select();else search()});
+inp.addEventListener('blur',close);
+inp.addEventListener('keydown',e=>{
+  if(e.key==='Escape')return close();
+  if(list.hidden||!hits.length)return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();at=(at+(e.key==='ArrowDown'?1:-1)+hits.length)%hits.length;mark()}
+  if(e.key==='Enter'){e.preventDefault();pick(hits[at]);if(innerWidth<900)inp.blur()}
+});
+}
+</script></body></html>
